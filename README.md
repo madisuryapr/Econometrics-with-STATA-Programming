@@ -2,9 +2,9 @@
 
 ![STATA](https://img.shields.io/badge/STATA_17-910029?style=for-the-badge&label=Language)
 
-> **Employing STATA Programming Language for Estimating Econometric Models in the Fields of Economics, Financial Economics, and Banking & Finance**
+> **Utilizing STATA Syntaxes Language for Estimating Econometric Models in the Fields of Economics, Financial Economics, and Banking & Finance**
 
-In this repository, I wanted to present various econometric model estimations using STATA programming language. Economics, Financial Economics, Banking & Finance are three main domain knowledges within this repository. Most of the estimations will utilize time series datasets, but it does not mean that panel datasets will not be employed.  
+In this repository, I wanted to present various econometric model estimations using STATA syntaxes language. Economics, Financial Economics, Banking & Finance are three main domain knowledges within this repository. Most of the estimations will utilize time series datasets, but it does not mean that panel datasets will not be employed.  
 
 This repository covers following econometric estimations:
 - Linear Regression Model (including single and multiple independent variables)
